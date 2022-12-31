@@ -17,16 +17,20 @@ ActualBase <-- DeferrableActual
 ActualBase <-- ActualExperienceAdjustmentOnPremium
 ActualBase <-- TechnicalMargin
 Actual <-- ActualToIfrsVariable 
-AdvanceActual
-OverdueActual
-DeferrableActual
-BeExperienceAdjustmentForPremium
-ActualExperienceAdjustmentOnPremium
-TechnicalMargin
-AllocateTechnicalMargin
-ContractualServiceMargin
-LossComponent
-LossRecoveryComponent
+AdvanceActual <-- ActualToIfrsVariable
+OverdueActual <-- ActualToIfrsVariable
+DeferrableActual <-- DeferrableToIfrsVariable 
+BeExperienceAdjustmentForPremium  <-- TechnicalMargin
+BeExperienceAdjustmentForPremium  <-- EaForPremiumToIfrsVariable 
+ActualExperienceAdjustmentOnPremium  <-- TechnicalMargin
+ActualExperienceAdjustmentOnPremium  <-- EaForPremiumToIfrsVariable 
+TechnicalMargin <-- AllocateTechnicalMargin
+AllocateTechnicalMargin <-- ContractualServiceMargin
+AllocateTechnicalMargin <-- LossComponent
+AllocateTechnicalMargin <-- LossRecoveryComponent
+ContractualServiceMargin <-- TmToIfrsVariable
+LossComponent <-- TmToIfrsVariable
+LossRecoveryComponent <-- TmToIfrsVariable
 
 class PvToIfrsVariable{
 PvLocked
