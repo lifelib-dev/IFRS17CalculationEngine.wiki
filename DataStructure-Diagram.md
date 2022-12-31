@@ -1,3 +1,5 @@
+## IfrsVariable and RawVariable
+
 ```mermaid
 classDiagram
 class IKeyed {
@@ -44,6 +46,8 @@ BaseDataRecord <|-- IfrsVariable
 BaseDataRecord <|-- RawVariable
 ```
 
+## DataNode
+
 ```mermaid
 classDiagram
 class KeyedDimension{
@@ -59,6 +63,14 @@ class DataNode {
     +string LineOfBusiness
     +string ValuationApproach
     +string OciType
+}
+class GroupOfContract {
+    +int AnnualCohort
+    +string LiabilityType
+    +string Profitability
+    +string Portfolio
+    +string YieldCurveName
+    +string Partner
 }
 KeyedDimension <|-- DataNode
 IPartitioned <|-- DataNode
