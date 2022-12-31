@@ -63,5 +63,9 @@ class DataNode {
 KeyedDimension <|-- DataNode
 IPartitioned <|-- DataNode
 DataNode <|-- Portfolio
+Portfolio <|-- InsurancePortfolio 
+Portfolio <|-- ReinsurancePortfolio 
 DataNode <|-- GroupOfContract 
+GroupOfContract <|-- GroupOfInsuranceContract 
+GroupOfContract <|-- GroupOfReinsuranceContract 
 ```
