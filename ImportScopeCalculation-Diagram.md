@@ -3,13 +3,20 @@ classDiagram
 
 PvLocked <-- PvToIfrsVariable 
 PvCurrent <-- PvToIfrsVariable 
-RaLocked
-RaCurrent
-CoverageUnitCashflow
-MonthlyAmortizationFactorCashflow
-CurrentPeriodAmortizationFactor
-ActualBase
-Actual
+RaLocked <-- RaToIfrsVariable 
+RaLocked <-- TechnicalMargin
+RaCurrent <-- RaToIfrsVariable 
+CoverageUnitCashflow <-- MonthlyAmortizationFactorCashflow
+MonthlyAmortizationFactorCashflow <-- CurrentPeriodAmortizationFactor
+CurrentPeriodAmortizationFactor <-- DeferrableActual
+CurrentPeriodAmortizationFactor <-- TechnicalMargin
+ActualBase <-- Actual
+ActualBase <-- AdvanceActual
+ActualBase <-- OverdueActual
+ActualBase <-- DeferrableActual
+ActualBase <-- ActualExperienceAdjustmentOnPremium
+ActualBase <-- TechnicalMargin
+Actual <-- ActualToIfrsVariable 
 AdvanceActual
 OverdueActual
 DeferrableActual
