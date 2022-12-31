@@ -46,14 +46,22 @@ BaseDataRecord <|-- RawVariable
 
 ```mermaid
 classDiagram
-class IKeyed {
-    +Guid Id
-
+class KeyedDimension{
+    +string SystemName
+    +string DisplayName
 }
 class IPartitioned {
     +Guid Partition
 }
-
+class DataNode {
+    +string ContractualCurrency
+    +string FunctionalCurrency
+    +string LineOfBusiness
+    +string ValuationApproach
+    +string OciType
+}
 KeyedDimension <|-- DataNode
 IPartitioned <|-- DataNode
+DataNode <|-- Portfolio
+DataNode <|-- GroupOfContract 
 ```
