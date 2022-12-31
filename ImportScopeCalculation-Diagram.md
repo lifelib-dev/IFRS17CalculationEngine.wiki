@@ -1,6 +1,11 @@
 ```mermaid
 classDiagram
 
+PvLocked <-- PvToIfrsVariable 
+PvCurrent <-- PvToIfrsVariable 
+RaLocked
+RaCurrent
+CoverageUnitCashflow
 MonthlyAmortizationFactorCashflow
 CurrentPeriodAmortizationFactor
 ActualBase
