@@ -43,3 +43,17 @@ BaseVariableIdentity <|-- ImportIdentity
 BaseDataRecord <|-- IfrsVariable
 BaseDataRecord <|-- RawVariable
 ```
+
+```mermaid
+classDiagram
+class IKeyed {
+    +Guid Id
+
+}
+class IPartitioned {
+    +Guid Partition
+}
+
+KeyedDimension <|-- DataNode
+IPartitioned <|-- DataNode
+```
