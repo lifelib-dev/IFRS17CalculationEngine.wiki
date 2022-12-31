@@ -1,3 +1,28 @@
+## Args
+
+```mermaid
+classDiagram
+class Args {
++string ReportingNode
++int Year
++int Month
++Periodicity Periodicity
++string Scenario
+}
+class ImportArgs {
++string ImportFormat
+}
+class ReportArgs {
++string HierarchyName
++CurrencyType CurrencyType
++string ReportName
+
+}
+
+Args <|-- ImportArgs
+Args <|-- ReportArgs
+```
+
 ## IfrsVariable and RawVariable
 
 ```mermaid
