@@ -1,4 +1,4 @@
-
+ChatGPT's answers
 
 When you fork a GitHub repository, you will get a copy of the repository along with its branches and commits, but tags are not automatically copied over. To copy the tags from the original repository to your fork, you can use the command line tool "git" in the following way:
 
